@@ -30,6 +30,7 @@ const skin:ThemeSkin = {
     "layoutConfig":{
         "theme":"light",
         "primaryColor":"#4a3a88",
+        "colorLink":"#6c50df",
         "noneHeader":false,
         "hideBorder":false,
         "asideBlur":true,

@@ -35,6 +35,7 @@ const skin:ThemeSkin = {
         "hideBorder":true,
         "splitMenu":false,        
         "primaryColor":"#4a3a88",
+        "colorLink":"#6c50df",
         "containerMargin":12,
         "menuIconSize":16,
         "noneHeader":true,

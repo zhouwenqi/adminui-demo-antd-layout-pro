@@ -29,7 +29,8 @@ const skin:ThemeSkin = {
     "skinType":"system",
     "layoutConfig":{
         "theme":"dark",
-        "primaryColor":"#5337c1",
+        "primaryColor":"#6e53da",
+        "colorLink":"#785ce7",
         "noneHeader":false,
         "hideBorder":false,
         "asideBlur":true,
