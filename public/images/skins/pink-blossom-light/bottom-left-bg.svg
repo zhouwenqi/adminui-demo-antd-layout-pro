@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" fill="none">
+  <defs>
+    <linearGradient id="garden-wash" x1="380" y1="280" x2="380" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f7dce7" stop-opacity="0"/>
+      <stop offset="1" stop-color="#edb2c9" stop-opacity=".66"/>
+    </linearGradient>
+    <linearGradient id="branch" x1="85" y1="560" x2="407" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b46b87"/>
+      <stop offset="1" stop-color="#d18aa4"/>
+    </linearGradient>
+    <linearGradient id="fade-horizontal" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#000"/>
+      <stop offset=".16" stop-color="#fff"/>
+      <stop offset=".82" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <linearGradient id="fade-vertical" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#000"/>
+      <stop offset=".16" stop-color="#fff"/>
+      <stop offset=".78" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="soft-horizontal" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="760" height="620">
+      <rect width="760" height="620" fill="url(#fade-horizontal)"/>
+    </mask>
+    <mask id="soft-vertical" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="760" height="620">
+      <rect width="760" height="620" fill="url(#fade-vertical)"/>
+    </mask>
+  </defs>
+  <g mask="url(#soft-vertical)">
+    <g mask="url(#soft-horizontal)">
+      <path d="M0 399c114-58 215-40 316 5 103 46 201 37 284-12 57-33 108-40 160-17v245H0V399Z" fill="url(#garden-wash)"/>
+      <path d="M20 617c80-113 153-190 209-291 53-95 108-157 193-211" stroke="url(#branch)" stroke-width="9" stroke-linecap="round"/>
+      <path d="M164 414c-44-57-79-85-131-98M220 324c-5-69 6-111 34-164M301 224c56-30 95-42 151-37M128 489c-42-9-75-7-119 5" stroke="#ba7890" stroke-width="5" stroke-linecap="round"/>
+      <g fill="#e58eae" fill-opacity=".86">
+        <ellipse cx="199" cy="296" rx="10" ry="23" transform="rotate(-12 199 296)"/>
+        <ellipse cx="199" cy="296" rx="10" ry="23" transform="rotate(60 199 296)"/>
+        <ellipse cx="199" cy="296" rx="10" ry="23" transform="rotate(132 199 296)"/>
+        <ellipse cx="199" cy="296" rx="10" ry="23" transform="rotate(204 199 296)"/>
+        <ellipse cx="199" cy="296" rx="10" ry="23" transform="rotate(276 199 296)"/>
+        <ellipse cx="283" cy="208" rx="9" ry="21" transform="rotate(15 283 208)"/>
+        <ellipse cx="283" cy="208" rx="9" ry="21" transform="rotate(87 283 208)"/>
+        <ellipse cx="283" cy="208" rx="9" ry="21" transform="rotate(159 283 208)"/>
+        <ellipse cx="283" cy="208" rx="9" ry="21" transform="rotate(231 283 208)"/>
+        <ellipse cx="283" cy="208" rx="9" ry="21" transform="rotate(303 283 208)"/>
+        <ellipse cx="376" cy="139" rx="8" ry="18" transform="rotate(-8 376 139)"/>
+        <ellipse cx="376" cy="139" rx="8" ry="18" transform="rotate(64 376 139)"/>
+        <ellipse cx="376" cy="139" rx="8" ry="18" transform="rotate(136 376 139)"/>
+        <ellipse cx="376" cy="139" rx="8" ry="18" transform="rotate(208 376 139)"/>
+        <ellipse cx="376" cy="139" rx="8" ry="18" transform="rotate(280 376 139)"/>
+      </g>
+      <g fill="#fff5f9">
+        <circle cx="199" cy="296" r="6"/>
+        <circle cx="283" cy="208" r="5"/>
+        <circle cx="376" cy="139" r="4.5"/>
+      </g>
+      <g fill="#d9769b" fill-opacity=".62">
+        <path d="M82 251c11-12 22-12 33 0-11 12-22 12-33 0Z" transform="rotate(28 82 251)"/>
+        <path d="M338 314c9-10 18-10 27 0-9 10-18 10-27 0Z" transform="rotate(-38 338 314)"/>
+        <path d="M81 431c8-9 17-9 25 0-8 9-17 9-25 0Z" transform="rotate(22 81 431)"/>
+      </g>
+    </g>
+  </g>
+</svg>

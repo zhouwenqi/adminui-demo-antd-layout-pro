@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <radialGradient id="sky-glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 345 -390 0 657 110)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffefe" stop-opacity=".96"/>
+      <stop offset=".58" stop-color="#f8d7e5" stop-opacity=".76"/>
+      <stop offset="1" stop-color="#f8d7e5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="horizon" x1="450" y1="326" x2="450" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#edb7cd" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#e89bb9" stop-opacity=".5"/>
+    </linearGradient>
+    <linearGradient id="fade-horizontal" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#000"/>
+      <stop offset=".18" stop-color="#fff"/>
+      <stop offset=".82" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <linearGradient id="fade-vertical" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#000"/>
+      <stop offset=".15" stop-color="#fff"/>
+      <stop offset=".72" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="soft-horizontal" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="900" height="600">
+      <rect width="900" height="600" fill="url(#fade-horizontal)"/>
+    </mask>
+    <mask id="soft-vertical" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="900" height="600">
+      <rect width="900" height="600" fill="url(#fade-vertical)"/>
+    </mask>
+  </defs>
+  <g mask="url(#soft-vertical)">
+    <g mask="url(#soft-horizontal)">
+      <ellipse cx="650" cy="130" rx="390" ry="350" fill="url(#sky-glow)"/>
+      <circle cx="690" cy="175" r="86" fill="#fff9fc" fill-opacity=".72"/>
+      <circle cx="690" cy="175" r="64" fill="#ffeaf2" fill-opacity=".75"/>
+      <path d="M0 442c120-68 210-79 321-45 99 30 157 28 245-25 100-60 210-73 334-20v248H0V442Z" fill="url(#horizon)"/>
+      <path d="M0 506c137-49 241-26 346 3 109 30 211 9 302-38 83-42 164-43 252-12v141H0V506Z" fill="#f3c3d6" fill-opacity=".32"/>
+      <g fill="#d9769b" fill-opacity=".55">
+        <path d="M516 104c12-12 24-12 35 0-12 12-24 12-35 0Z" transform="rotate(-23 516 104)"/>
+        <path d="M803 271c10-11 20-11 30 0-10 11-20 11-30 0Z" transform="rotate(31 803 271)"/>
+        <path d="M596 326c9-10 18-10 27 0-9 10-18 10-27 0Z" transform="rotate(-47 596 326)"/>
+        <path d="M745 72c8-9 17-9 25 0-8 9-17 9-25 0Z" transform="rotate(19 745 72)"/>
+        <path d="M406 226c8-9 17-9 25 0-8 9-17 9-25 0Z" transform="rotate(-12 406 226)"/>
+      </g>
+    </g>
+  </g>
+</svg>

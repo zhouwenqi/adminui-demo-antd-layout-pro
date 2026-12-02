@@ -44,5 +44,8 @@ export default {
     "skin.parkWavesLight.label":"Colored waves(light)",
     "skin.parkWavesSider.label":"Colored waves(sider)",
     "skin.parkWavesNone.label":"Simple sider",
+    "skin.redWavesLight.label":"Red waves (light)",
+    "skin.greenWoodsLight.label":"Green woods (light)",
+    "skin.pinkBlossomLight.label":"Pink blossoms (light)",
     "skin.none.label":"None",
 }

@@ -44,5 +44,8 @@ export default {
     "skin.parkWavesLight.label":"彩色波纹(亮色)",
     "skin.parkWavesSider.label":"彩色波纹(侧栏)",
     "skin.parkWavesNone.label":"简约侧栏风格",
+    "skin.redWavesLight.label":"红色波纹(明亮)",
+    "skin.greenWoodsLight.label":"绿色森林(明亮)",
+    "skin.pinkBlossomLight.label":"樱花粉(明亮)",
     "skin.none.label":"无",
 }
