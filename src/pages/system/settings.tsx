@@ -80,7 +80,7 @@ export default function(){
 
     // skin label locale    
     themeSkinMap["system"].forEach((item)=>{
-        item.label = intl.formatMessage({id:`skin.${item.name}.label`})
+        item.label = intl.formatMessage({id:`skin.${item.name}.label`,defaultMessage:item.label || item.name})
     })
 
     let skinOptions = themeSkinMap["system"].map(item=>({label:<SkinItem data={item} />,value:item.name,tooltip:item.label}))

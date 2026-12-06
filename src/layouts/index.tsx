@@ -1,3 +1,4 @@
+import wardenSkin from "../components/warden-skins";
 import { BrandPopoverPanel, UserPopoverPanel } from "@/components/PopoverPanel";
 import { ThemeButton } from "@/components/ThemeButton";
 import { AntdLayout } from "@adminui-dev/antd-layout";
@@ -9,7 +10,6 @@ import antdEnUS from 'antd/locale/en_US';
 import zhCN from "@/locales/zh-CN";
 import enUS from "@/locales/en-US";
 import { LanguageButton } from "@/components/LanguageButton";
-import wardenSkins from "@/components/warden-skins";
 const localeMessages: Record<string, LocaleMessage> = {
   "zh-CN": {
     locale: antdZhCN.locale,
@@ -39,8 +39,8 @@ export default function () {
   const layoutConfig: LayoutConfig = {
     layoutType: "leftMenu",
     asideMenuInline: true,
+    skinName:'vintageBrown',
     hideAsideMenuDataEmpty: true,
-    skinName: "redWavesLight",
     collapsedPosition: "center",
     menuIconSize: 16,
     disabledLocale: false,
@@ -57,7 +57,7 @@ export default function () {
     }
   };
   return <>
-            <AntdLayout layoutConfig={layoutConfig} menuData={menuData} themeSkins={wardenSkins} localeMessages={localeMessages}>
+            <AntdLayout layoutConfig={layoutConfig} menuData={menuData} localeMessages={localeMessages} themeSkins={wardenSkin}>
                 <AntdLayout.BrandPopoverContent>
                     <BrandPopoverPanel />
                 </AntdLayout.BrandPopoverContent>

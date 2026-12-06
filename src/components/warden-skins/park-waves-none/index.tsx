@@ -14,6 +14,9 @@ const ImageBackground=()=>{
 const skin:ThemeSkin = {
     "name":"parkWavesNone",    
     "skinType":"system",
+    "author":"zhouwenqi",
+    "description":"Minimalist sidebar style",
+    "publishDate":"2025/9/13 14:32",
     "layoutConfig":{
         "theme":"light",
         "layoutType":"leftMenu",

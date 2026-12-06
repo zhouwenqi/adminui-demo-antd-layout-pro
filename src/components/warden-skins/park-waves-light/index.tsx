@@ -27,6 +27,9 @@ const ImageBackground=()=>{
 const skin:ThemeSkin = {
     "name":"parkWavesLight",    
     "skinType":"system",
+    "author":"zhouwenqi",
+    "description":"A bright theme skin featuring purple water ripples",
+    "publishDate":"2025/9/12 14:19",
     "layoutConfig":{
         "theme":"light",
         "primaryColor":"#4a3a88",
@@ -38,11 +41,11 @@ const skin:ThemeSkin = {
         "largeBrand":true,
         "containerBlur":true,
         "menuItemSelectColor":"primary",
-    },    
+    },   
     "antdToken":{
         "colorBgBase": "#f9f8fd",
         "colorTextBase": "#0a0324"
-    },
+    },     
     "logo":"/images/skins/park-waves-light/app-logo-light.webp",
     "icon":"/images/skins/park-waves-light/skin-icon-light.webp",
     "backgroundContent":<ImageBackground  />
